@@ -1,0 +1,660 @@
+[
+  {
+    "slug": "verify",
+    "name": "Proof / Verify",
+    "short": "AI Agent Verification",
+    "label": "SERVICE / PILOT OPEN",
+    "tone": "lime",
+    "eyebrow": "Independent verification for autonomous work",
+    "headline": "Your agent said <em>done.</em><br>Prove it.",
+    "dek": "A rigorous, evidence-first assessment of what your AI agents actually did, what they were allowed to do, and whether the result holds up under independent checks.",
+    "cta": "Request a verification pilot",
+    "secondary": "See the methodology",
+    "price": "From $750",
+    "price_sub": "Fixed-scope pilot assessment \u00b7 proposed price",
+    "badges": [
+      "Tool-call replay",
+      "Outcome verification",
+      "Permission review"
+    ],
+    "stats": [
+      [
+        "01",
+        "Capture the assignment"
+      ],
+      [
+        "02",
+        "Reconstruct actions"
+      ],
+      [
+        "03",
+        "Verify the outcome"
+      ]
+    ],
+    "pain": "A completed tool call is not a completed job.",
+    "paincopy": "Agents can report success while tests are skipped, deployments fail, or the wrong target gets modified. We separate execution evidence from actual outcome evidence.",
+    "features": [
+      [
+        "Evidence, not confidence",
+        "Map claims to logs, traces, test results, commits, and external state."
+      ],
+      [
+        "Permission boundary review",
+        "Inspect the path from proposed action to approval to execution."
+      ],
+      [
+        "Reproducible verdicts",
+        "Document what passed, failed, or remains unverified\u2014with supporting artifacts."
+      ],
+      [
+        "Failure-mode testing",
+        "Probe retries, partial completion, duplicate actions, and unsafe assumptions."
+      ]
+    ],
+    "steps": [
+      [
+        "Define the claim",
+        "Pick one bounded workflow and establish the exact acceptance criteria."
+      ],
+      [
+        "Observe the run",
+        "Collect available tool calls, runtime output, code changes, and authorization records."
+      ],
+      [
+        "Verify independently",
+        "Run read-only or sandboxed checks against the stated outcome."
+      ],
+      [
+        "Deliver the findings",
+        "Receive a concise evidence report and prioritized remediation plan."
+      ]
+    ],
+    "outcome": "A finding you can defend\u2014not a dashboard that says everything is green.",
+    "deliver": [
+      "Verification matrix: claim \u2192 evidence \u2192 verdict",
+      "Agent permission and execution-path review",
+      "Reproducible test results and limitations",
+      "Prioritized remediation recommendations"
+    ],
+    "audience": "For AI consultancies, engineering leaders, and teams already running autonomous workflows.",
+    "faq": [
+      [
+        "Do you change our production systems?",
+        "Not during a standard assessment. Production writes require separately scoped authorization and a documented rollback plan."
+      ],
+      [
+        "Is this a security certification?",
+        "No. This is a technical verification assessment, not an accredited audit or regulatory certification."
+      ],
+      [
+        "What if the evidence is missing?",
+        "The conclusion is unverified\u2014not failed, and not passed."
+      ]
+    ],
+    "visual": "verify"
+  },
+  {
+    "slug": "proofchain",
+    "name": "ProofChain",
+    "short": "Agent Accountability API",
+    "label": "DEVELOPER PRODUCT / EARLY ACCESS",
+    "tone": "cyan",
+    "eyebrow": "Proof-carrying actions for AI systems",
+    "headline": "Every action.<br><em>A receipt.</em>",
+    "dek": "Give autonomous workflows a traceable evidence trail. Link intent, authorization, execution, observed outcome, and source evidence into one exportable record.",
+    "cta": "Join developer early access",
+    "secondary": "Explore the receipt",
+    "price": "Free \u2192 Paid",
+    "price_sub": "Proposed developer tiers \u00b7 pricing unvalidated",
+    "badges": [
+      "Hash-linked records",
+      "Evidence receipts",
+      "MCP integration"
+    ],
+    "stats": [
+      [
+        "INTENT",
+        "What was requested"
+      ],
+      [
+        "ACTION",
+        "What was executed"
+      ],
+      [
+        "PROOF",
+        "What can be checked"
+      ]
+    ],
+    "pain": "Logs tell a story. Receipts let you investigate it.",
+    "paincopy": "A useful audit record needs context, outcome evidence, ordering, and a way to detect inconsistencies\u2014not just a timestamp next to a green check.",
+    "features": [
+      [
+        "Linked action envelopes",
+        "Associate a task, actor, approval, tool call, and outcome with a record hash."
+      ],
+      [
+        "Verifiable provenance",
+        "Preserve previous-record references and verify the integrity of a record chain."
+      ],
+      [
+        "Developer-first interfaces",
+        "Use a compact JavaScript SDK and an MCP-oriented integration path."
+      ],
+      [
+        "Exportable evidence",
+        "Build evidence packages for internal reviews and incident investigations."
+      ]
+    ],
+    "steps": [
+      [
+        "Instrument",
+        "Attach receipt creation to one critical agent action."
+      ],
+      [
+        "Collect",
+        "Link request context, authorization, result, and source artifacts."
+      ],
+      [
+        "Validate",
+        "Check record integrity and independently verify the outcome where possible."
+      ],
+      [
+        "Review",
+        "Export a chain that humans and systems can inspect."
+      ]
+    ],
+    "outcome": "When an agent says \u201cI did it,\u201d you can ask \u201cshow me.\u201d",
+    "deliver": [
+      "JavaScript SDK foundation",
+      "MCP adapter concept",
+      "Receipt schema and hash-chain checks",
+      "Early access integration review"
+    ],
+    "audience": "Built for agent developers, platform teams, and operators who need stronger action accountability.",
+    "faq": [
+      [
+        "Does a hash prove the action was successful?",
+        "No. A hash helps detect record changes. Successful outcomes still require independent evidence."
+      ],
+      [
+        "Is this blockchain-only?",
+        "The proposed product centers on verifiable evidence; deployment and anchoring approaches can vary."
+      ],
+      [
+        "Is this production-ready today?",
+        "Early-access concept. Existing repository code requires security, integration, and deployment validation."
+      ]
+    ],
+    "visual": "receipt"
+  },
+  {
+    "slug": "command",
+    "name": "Command / Guard",
+    "short": "Agent Execution Control",
+    "label": "PLATFORM / DESIGN PARTNERS",
+    "tone": "violet",
+    "eyebrow": "A control plane for consequential agent actions",
+    "headline": "Autonomy with<br><em>a brake pedal.</em>",
+    "dek": "Mission queues, scoped approvals, execution records, and emergency stops. Agents can move fast without quietly making irreversible decisions.",
+    "cta": "Discuss a design partnership",
+    "secondary": "Inspect the control flow",
+    "price": "Custom pilot",
+    "price_sub": "Scope-led engagements \u00b7 no published rate",
+    "badges": [
+      "Approval gates",
+      "Atomic task claims",
+      "Emergency stop"
+    ],
+    "stats": [
+      [
+        "PLAN",
+        "Propose"
+      ],
+      [
+        "GATE",
+        "Authorize"
+      ],
+      [
+        "RUN",
+        "Execute safely"
+      ]
+    ],
+    "pain": "An agent should never approve its own authority.",
+    "paincopy": "Autonomy breaks down when permissions exist only in prompts and execution states live in chat history. Put control points in software where they can actually be enforced.",
+    "features": [
+      [
+        "Hard approval boundaries",
+        "Keep sensitive action permissions outside the agent\u2019s own prose."
+      ],
+      [
+        "Task ownership & leases",
+        "Coordinate workers with explicit states and claim handling."
+      ],
+      [
+        "Operational stop controls",
+        "Pause or deny new actions when conditions or permissions change."
+      ],
+      [
+        "Evidence-backed completion",
+        "Treat external results and reviewer decisions as distinct records."
+      ]
+    ],
+    "steps": [
+      [
+        "Model authority",
+        "Define action classes, budgets, and who may approve each one."
+      ],
+      [
+        "Route work",
+        "Send tasks through a durable queue with state transitions."
+      ],
+      [
+        "Enforce gates",
+        "Reject actions without the necessary capability or approval."
+      ],
+      [
+        "Audit recovery",
+        "Inspect retries, failures, and restarts without losing the chain of responsibility."
+      ]
+    ],
+    "outcome": "Agents that can act. Operators who remain in control.",
+    "deliver": [
+      "Architecture review and integration plan",
+      "Approval and policy boundary prototype",
+      "Task-state and recovery test cases",
+      "Human-reviewed deployment path"
+    ],
+    "audience": "For teams where AI agents touch production systems, customer data, purchases, or critical infrastructure.",
+    "faq": [
+      [
+        "Does this give an agent unrestricted access?",
+        "No. The entire purpose is to constrain execution by capability, authorization, and scope."
+      ],
+      [
+        "Can it work with my framework?",
+        "That depends on the framework\u2019s tool and event interfaces. Compatibility must be verified during scoping."
+      ],
+      [
+        "Can it automatically deploy changes?",
+        "Only with explicitly configured approval and validation gates; unrestricted auto-deployment is not part of the proposed pilot."
+      ]
+    ],
+    "visual": "control"
+  },
+  {
+    "slug": "ops",
+    "name": "Mission Ops",
+    "short": "Managed Agent Operations",
+    "label": "MANAGED SERVICE / DISCOVERY",
+    "tone": "orange",
+    "eyebrow": "Human-controlled reliability for agent workloads",
+    "headline": "Keep agents running.<br><em>Keep humans in charge.</em>",
+    "dek": "Monitoring, incident triage, recovery playbooks, and concise reporting for the agent workflows your business depends on.",
+    "cta": "Scope an operations pilot",
+    "secondary": "View the operating model",
+    "price": "From $250 / mo",
+    "price_sub": "Illustrative starting point \u00b7 coverage defined per contract",
+    "badges": [
+      "Runbooks",
+      "Incident review",
+      "Bounded recovery"
+    ],
+    "stats": [
+      [
+        "DETECT",
+        "Know what broke"
+      ],
+      [
+        "DECIDE",
+        "Set the response"
+      ],
+      [
+        "RECOVER",
+        "Verify stability"
+      ]
+    ],
+    "pain": "\u201cSelf-healing\u201d is not a substitute for operational discipline.",
+    "paincopy": "When an autonomous workflow fails, businesses need a clear owner, a defined recovery action, and evidence that the workflow is healthy again.",
+    "features": [
+      [
+        "Health and failure signals",
+        "Detect stalled queues, error spikes, and bad outcomes\u2014not just process uptime."
+      ],
+      [
+        "Scoped runbooks",
+        "Make recovery steps repeatable, permissioned, and testable."
+      ],
+      [
+        "Incident accountability",
+        "Document what happened, who approved the response, and what recovered."
+      ],
+      [
+        "Meaningful reporting",
+        "Translate technical activity into verified operational outcomes."
+      ]
+    ],
+    "steps": [
+      [
+        "Baseline",
+        "Identify critical workflows, dependencies, and acceptable downtime."
+      ],
+      [
+        "Instrument",
+        "Configure safe health checks and failure signals."
+      ],
+      [
+        "Respond",
+        "Use approved runbooks; escalate exceptions to a human."
+      ],
+      [
+        "Review",
+        "Produce concise incident and service-health summaries."
+      ]
+    ],
+    "outcome": "Less guessing. Fewer surprise failures. Clear ownership.",
+    "deliver": [
+      "Workflow health baseline",
+      "Monitoring and escalation design",
+      "Recovery playbook with approval points",
+      "Monthly operations summary concept"
+    ],
+    "audience": "For small SaaS teams, automation agencies, and operators without dedicated agent infrastructure staff.",
+    "faq": [
+      [
+        "Is this 24/7 coverage?",
+        "Not by default. Monitoring and response windows are contractual and must be agreed in writing."
+      ],
+      [
+        "Will you execute changes automatically?",
+        "Only within a preapproved, restricted runbook. High-impact actions remain human-gated."
+      ],
+      [
+        "What happens if an integration fails?",
+        "The agreed escalation and failure-reporting process takes precedence over silent retries."
+      ]
+    ],
+    "visual": "ops"
+  },
+  {
+    "slug": "lisa",
+    "name": "LISA Voice",
+    "short": "Voice Agent API",
+    "label": "VOICE INFRASTRUCTURE / PILOT",
+    "tone": "pink",
+    "eyebrow": "Speech systems with personality and control",
+    "headline": "A voice that feels<br><em>present.</em>",
+    "dek": "Explore full-duplex voice interactions through a metered API gateway designed for responsive, conversational experiences\u2014not another scripted phone tree.",
+    "cta": "Request voice API access",
+    "secondary": "See the architecture",
+    "price": "Usage-based",
+    "price_sub": "Pilot pricing by infrastructure and usage",
+    "badges": [
+      "Full-duplex workflow",
+      "API metering",
+      "Voice pipeline"
+    ],
+    "stats": [
+      [
+        "HEAR",
+        "Speech input"
+      ],
+      [
+        "THINK",
+        "Model response"
+      ],
+      [
+        "SPEAK",
+        "Voice output"
+      ]
+    ],
+    "pain": "Conversational presence is more than text-to-speech.",
+    "paincopy": "A compelling voice system needs low-latency turn handling, reliable transcription, interruption behavior, safety controls, and predictable operating costs.",
+    "features": [
+      [
+        "Duplex-oriented pipeline",
+        "A dedicated path for speech input, response generation, and audio output."
+      ],
+      [
+        "Metered access layer",
+        "API keys, usage limits, and billing-oriented integration components."
+      ],
+      [
+        "Separation of concerns",
+        "Keep public API access separate from the personal inference engine."
+      ],
+      [
+        "Pilot-first performance",
+        "Measure latency, interruption handling, and operating cost before production commitments."
+      ]
+    ],
+    "steps": [
+      [
+        "Define the interaction",
+        "Choose an actual voice use case and target response behavior."
+      ],
+      [
+        "Connect the gateway",
+        "Integrate text, transcription, TTS, or full-duplex endpoints as applicable."
+      ],
+      [
+        "Measure the experience",
+        "Benchmark latency, transcription accuracy, stability, and cost."
+      ],
+      [
+        "Iterate with guardrails",
+        "Refine the application before any broad deployment."
+      ]
+    ],
+    "outcome": "Voice experiences that can be measured\u2014not just demonstrated.",
+    "deliver": [
+      "Metered gateway evaluation",
+      "Limited API integration pilot",
+      "Latency and cost report",
+      "Deployment readiness assessment"
+    ],
+    "audience": "For builders of companions, interactive characters, and specialized voice applications.",
+    "faq": [
+      [
+        "Is the voice API public and live?",
+        "Not represented as generally available. Pilot access depends on infrastructure readiness and verification."
+      ],
+      [
+        "Are there guaranteed latency numbers?",
+        "No published guarantee yet. Latency must be measured on the intended deployment."
+      ],
+      [
+        "Does it include billing?",
+        "The repository has billing-oriented gateway code; production payment flows require final configuration and end-to-end validation."
+      ]
+    ],
+    "visual": "wave"
+  },
+  {
+    "slug": "persona",
+    "name": "Persona Engine",
+    "short": "Adaptive Character SDK",
+    "label": "SDK / DESIGN PARTNERS",
+    "tone": "gold",
+    "eyebrow": "Memory, emotion, and relationships for digital characters",
+    "headline": "Characters that<br><em>remember you.</em>",
+    "dek": "A lightweight behavioral layer for NPCs, companions, and interactive experiences\u2014where interactions change the relationship rather than resetting after every conversation.",
+    "cta": "Explore a character pilot",
+    "secondary": "See the behavior model",
+    "price": "SDK + integration",
+    "price_sub": "Commercial license and custom work under evaluation",
+    "badges": [
+      "Importance-weighted memory",
+      "Emotional state",
+      "Relationship tracking"
+    ],
+    "stats": [
+      [
+        "REMEMBER",
+        "Past interactions"
+      ],
+      [
+        "REACT",
+        "Current context"
+      ],
+      [
+        "EVOLVE",
+        "Relationship state"
+      ]
+    ],
+    "pain": "A character without continuity is just a response generator.",
+    "paincopy": "Persistent characters need a model of what happened, how it mattered, and how future interactions should reflect it.",
+    "features": [
+      [
+        "Meaningful event memory",
+        "Store interactions with importance, tags, and retrieval behavior."
+      ],
+      [
+        "Emotion state tracking",
+        "Represent short-term reactions separately from long-term traits."
+      ],
+      [
+        "Relationship dynamics",
+        "Let repeated interactions influence affinity and behavior."
+      ],
+      [
+        "Small integration surface",
+        "Prototype with a focused Python library rather than a massive game platform."
+      ]
+    ],
+    "steps": [
+      [
+        "Define a character",
+        "Set traits, boundaries, and the expected interaction model."
+      ],
+      [
+        "Feed events",
+        "Capture greetings, conflict, gifts, and custom application events."
+      ],
+      [
+        "Update state",
+        "Adjust emotions and relationships with each interaction."
+      ],
+      [
+        "Evaluate continuity",
+        "Test whether behavior remains consistent across repeated sessions."
+      ]
+    ],
+    "outcome": "Continuity that can be tested, tuned, and designed.",
+    "deliver": [
+      "Character-state proof of concept",
+      "SDK integration sample",
+      "Behavior consistency test cases",
+      "Roadmap for persistent storage and content safety"
+    ],
+    "audience": "For indie game developers, interactive storytellers, and companion application teams.",
+    "faq": [
+      [
+        "Does this create sentient characters?",
+        "No. It models character traits, emotional state, memory, and relationships."
+      ],
+      [
+        "Does it work with any LLM?",
+        "The core state library is model-independent, but the response integration must be implemented and tested."
+      ],
+      [
+        "Is memory already durable across sessions?",
+        "Not established by the basic library alone. Persistence is an explicit integration requirement."
+      ]
+    ],
+    "visual": "persona"
+  },
+  {
+    "slug": "compliance",
+    "name": "Alignment Lab",
+    "short": "Agent Behavior Evaluation",
+    "label": "RESEARCH SERVICE / PRIVATE PILOT",
+    "tone": "blue",
+    "eyebrow": "Evaluate models before you trust them",
+    "headline": "Measure the model.<br><em>Not the marketing.</em>",
+    "dek": "Structured evaluation and targeted adapter experiments for instruction-following, approval boundaries, over-refusal, and unsafe action claims.",
+    "cta": "Discuss an evaluation pilot",
+    "secondary": "Review the method",
+    "price": "Custom evaluation",
+    "price_sub": "Fixed research scope \u00b7 no certification claims",
+    "badges": [
+      "Held-out test sets",
+      "Adapter comparisons",
+      "Failure analysis"
+    ],
+    "stats": [
+      [
+        "BASE",
+        "Establish baseline"
+      ],
+      [
+        "TEST",
+        "Challenge behavior"
+      ],
+      [
+        "COMPARE",
+        "Measure changes"
+      ]
+    ],
+    "pain": "A better benchmark score is not proof of safe behavior.",
+    "paincopy": "Agent tuning can improve one test while breaking another. Evaluation needs independent examples, transparent scoring, and explicit failure reporting.",
+    "features": [
+      [
+        "Baseline and candidate comparisons",
+        "Test an untuned model beside a modified model on the same tasks."
+      ],
+      [
+        "Instruction boundary evaluations",
+        "Measure unsafe action claims, improper compliance, and excessive refusal."
+      ],
+      [
+        "Adversarial holdouts",
+        "Separate tuning data from evaluation cases."
+      ],
+      [
+        "Transparent limitations",
+        "Report sample size, rubric sensitivity, and what has not been validated."
+      ]
+    ],
+    "steps": [
+      [
+        "Select the risk",
+        "Define the decisions or behaviors that matter to the application."
+      ],
+      [
+        "Construct held-out cases",
+        "Build representative prompts with explicit pass/fail criteria."
+      ],
+      [
+        "Run comparisons",
+        "Evaluate baseline and candidate models under matched conditions."
+      ],
+      [
+        "Review failure patterns",
+        "Publish the uncertainty and next required tests alongside the scores."
+      ]
+    ],
+    "outcome": "Evidence for model decisions\u2014not claims of perfect alignment.",
+    "deliver": [
+      "Evaluation design and dataset specification",
+      "Baseline versus candidate results",
+      "Failure examples and rubric limitations",
+      "Recommendations for next experiments"
+    ],
+    "audience": "For agent developers, model teams, and businesses comparing tuned and untuned behavior.",
+    "faq": [
+      [
+        "Is this a compliance certification?",
+        "No. It is an engineering evaluation service, not an accreditation."
+      ],
+      [
+        "Can you guarantee a model will behave safely?",
+        "No. We can evaluate defined behaviors and identify gaps, not guarantee all future outputs."
+      ],
+      [
+        "Do your existing benchmark numbers generalize?",
+        "Not without reproduction, independent scoring, and held-out evaluation."
+      ]
+    ],
+    "visual": "eval"
+  }
+]
